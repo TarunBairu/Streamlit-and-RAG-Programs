@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+groq
+faiss-cpu
+sentence-transformers
+langchain
+langchain-community
+langchain-huggingface
+pypdf
+python-docx
+pandas
+openpyxl
+python-pptx
+torch
